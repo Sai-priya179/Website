@@ -1,5 +1,6 @@
 🌐 Simple Static Website
 This is a basic static website built using only HTML and CSS. It demonstrates clean structure, responsive design principles, and semantic markup without any JavaScript or external frameworks.
+
 📁 Project Structure
 project-root/
 ├── index.html
