@@ -15,23 +15,27 @@ project-root/
 
 
 🚀 Features
-- Semantic HTML5 structure
-- Responsive layout using Flexbox/Grid
-- Custom fonts and icons
-- Clean, maintainable CSS
-- Mobile-friendly design
+- Semantic HTML structure for better readability and accessibility
+- Clean and simple UI design using CSS
+- CSS hover effects and basic animations
+- Internal page navigation and external links
+- Image handling and basic styling effects
 🛠️ Technologies Used
 - HTML5 – for content structure
 - CSS3 – for styling and layout
-- Google Fonts – for typography (optional)
-- Media Queries – for responsiveness
 📦 How to Use
 - Clone the repository:
 git clone https://github.com/Sai-priya179/Website.git
 - Open index.html in your browser to view the site.
 📸 Screenshots
 Add screenshots of your website here if available.
+🌐 Deployment
+- The project is hosted using GitHub Pages / CodePen for easy access and sharing.
+🎯 Learning Outcomes
+- Improved understanding of HTML page structure
+- Hands-on experience with CSS styling and animations
+- Basic knowledge of frontend development and deployment
 📌 Notes
 - No JavaScript is used in this project.
 - Designed to be lightweight and fast-loading.
-- Ideal for portfolios, landing pages, or simple informational sites.
+- Ideal for portfolios, landing pages, or simple informational sites
